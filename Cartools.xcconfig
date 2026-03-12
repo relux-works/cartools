@@ -10,9 +10,7 @@
 
 #include "PrivateFrameworks.xcconfig"
 
-SYSTEM_FRAMEWORK_SEARCH_PATHS = $(inherited) $(SYSTEM_LIBRARY_DIR)/PrivateFrameworks
-
-FRAMEWORK_SEARCH_PATHS = $(PROJECT_DIR)/PrivateFrameworks
+SYSTEM_FRAMEWORK_SEARCH_PATHS = $(PROJECT_DIR)/PrivateFrameworks $(SYSTEM_LIBRARY_DIR)/PrivateFrameworks
 
 MACOSX_DEPLOYMENT_TARGET = 11.0
 

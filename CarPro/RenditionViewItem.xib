@@ -40,7 +40,7 @@
                                             <subviews>
                                                 <button verticalHuggingPriority="750" translatesAutoresizingMaskIntoConstraints="NO" id="wg4-2R-ypY">
                                                     <rect key="frame" x="0.0" y="0.0" width="44" height="12"/>
-                                                    <buttonCell key="cell" type="bevel" title="Vector" bezelStyle="rounded" image="square.3.stack.3d.middle.fill" catalog="system" imagePosition="leading" alignment="center" imageScaling="proportionallyDown" inset="2" id="yAP-Z7-ujS">
+                                                    <buttonCell key="cell" type="bevel" title="Vector" bezelStyle="rounded" image="square.3.layers.3d.middle.filled" catalog="system" imagePosition="leading" alignment="center" imageScaling="proportionallyDown" inset="2" id="yAP-Z7-ujS">
                                                         <behavior key="behavior" pushIn="YES" lightByBackground="YES" lightByGray="YES"/>
                                                         <font key="font" metaFont="miniSystem"/>
                                                     </buttonCell>
@@ -109,6 +109,6 @@
         </view>
     </objects>
     <resources>
-        <image name="square.3.stack.3d.middle.fill" catalog="system" width="16" height="17"/>
+        <image name="square.3.layers.3d.middle.filled" catalog="system" width="16" height="17"/>
     </resources>
 </document>

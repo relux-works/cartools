@@ -6,7 +6,7 @@
 //
 
 import XCTest
-@testable import Final_Car_Pro
+import Final_Car_Pro
 
 class ProTests: XCTestCase {
 

@@ -6,8 +6,12 @@
 //
 
 import Cocoa
+import UniformTypeIdentifiers
 
 class DocumentController: NSDocumentController {
+    private static let supportedContentTypes = ["car", "app", "framework", "bundle", "plugin"].compactMap {
+        UTType(filenameExtension: $0)
+    }
     
     override func newDocument(_ sender: Any?) {
         // the app doesn't support creating new documents
@@ -26,7 +30,7 @@ class DocumentController: NSDocumentController {
     }
 
     override func runModalOpenPanel(_ openPanel: NSOpenPanel, forTypes types: [String]?) -> Int {
-        openPanel.allowedFileTypes = ["car", "app", "framework", "bundle", "plugin"]
+        openPanel.allowedContentTypes = Self.supportedContentTypes
         openPanel.treatsFilePackagesAsDirectories = true
         openPanel.accessoryView = makeAccessoryView()
         return openPanel.runModal().rawValue

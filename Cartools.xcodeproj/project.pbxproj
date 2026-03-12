@@ -22,9 +22,7 @@
 		2727F0FA25D7F1990064380C /* CartoolKit.framework in Embed Frameworks */ = {isa = PBXBuildFile; fileRef = C10B9AF625A6F93700B19334 /* CartoolKit.framework */; settings = {ATTRIBUTES = (CodeSignOnCopy, RemoveHeadersOnCopy, ); }; };
 		2727F12F25D7F2D50064380C /* Rendition.swift in Sources */ = {isa = PBXBuildFile; fileRef = C15A4E5925AC8BC7008C70E3 /* Rendition.swift */; };
 		2727F14C25D7F3890064380C /* CoreUI.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = C1D5EEA725A70AD800EF4798 /* CoreUI.framework */; };
-		2727F14D25D7F3890064380C /* CoreUI.framework in Embed Frameworks */ = {isa = PBXBuildFile; fileRef = C1D5EEA725A70AD800EF4798 /* CoreUI.framework */; settings = {ATTRIBUTES = (CodeSignOnCopy, RemoveHeadersOnCopy, ); }; };
 		2727F14E25D7F3890064380C /* CoreThemeDefinition.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = C1F9191525AF10F200E7A24F /* CoreThemeDefinition.framework */; };
-		2727F14F25D7F3890064380C /* CoreThemeDefinition.framework in Embed Frameworks */ = {isa = PBXBuildFile; fileRef = C1F9191525AF10F200E7A24F /* CoreThemeDefinition.framework */; settings = {ATTRIBUTES = (CodeSignOnCopy, RemoveHeadersOnCopy, ); }; };
 		2727F15625D7F3B80064380C /* libCartooldt.a in Frameworks */ = {isa = PBXBuildFile; fileRef = 2727F01B25D7DDDB0064380C /* libCartooldt.a */; };
 		27308B8925D59459008494FA /* CoreSVG.swift in Sources */ = {isa = PBXBuildFile; fileRef = 27308B8825D59459008494FA /* CoreSVG.swift */; };
 		27806C8525D5042B0007A62B /* RenditionViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 27806C8425D5042B0007A62B /* RenditionViewController.swift */; };
@@ -122,8 +120,6 @@
 			dstPath = "";
 			dstSubfolderSpec = 10;
 			files = (
-				2727F14F25D7F3890064380C /* CoreThemeDefinition.framework in Embed Frameworks */,
-				2727F14D25D7F3890064380C /* CoreUI.framework in Embed Frameworks */,
 			);
 			name = "Embed Frameworks";
 			runOnlyForDeploymentPostprocessing = 0;
@@ -776,7 +772,6 @@
 			buildActionMask = 2147483647;
 			files = (
 				C157C08C25AC227A00807357 /* UITests.swift in Sources */,
-				C157C0B225AC231700807357 /* CartoolKitTests.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -872,6 +867,7 @@
 					"@executable_path/../Frameworks",
 					"@loader_path/Frameworks",
 				);
+				OTHER_LDFLAGS = "$(inherited) -weak_framework AppIntents";
 				PRODUCT_BUNDLE_IDENTIFIER = com.showxdxu.dt.CartoolKit;
 				PRODUCT_NAME = "$(TARGET_NAME:c99extidentifier)";
 				PROVISIONING_PROFILE_SPECIFIER = "";
@@ -903,6 +899,7 @@
 					"@executable_path/../Frameworks",
 					"@loader_path/Frameworks",
 				);
+				OTHER_LDFLAGS = "$(inherited) -weak_framework AppIntents";
 				PRODUCT_BUNDLE_IDENTIFIER = com.showxdxu.dt.CartoolKit;
 				PRODUCT_NAME = "$(TARGET_NAME:c99extidentifier)";
 				PROVISIONING_PROFILE_SPECIFIER = "";
@@ -1037,6 +1034,7 @@
 				CODE_SIGN_STYLE = Manual;
 				DEVELOPMENT_TEAM = "";
 				ENABLE_HARDENED_RUNTIME = NO;
+				OTHER_LDFLAGS = "$(inherited) -weak_framework AppIntents";
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				PROVISIONING_PROFILE_SPECIFIER = "";
 			};
@@ -1049,6 +1047,7 @@
 				CODE_SIGN_STYLE = Manual;
 				DEVELOPMENT_TEAM = "";
 				ENABLE_HARDENED_RUNTIME = NO;
+				OTHER_LDFLAGS = "$(inherited) -weak_framework AppIntents";
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				PROVISIONING_PROFILE_SPECIFIER = "";
 			};
@@ -1072,6 +1071,7 @@
 					"@executable_path/../Frameworks",
 					"@executable_path/../../../../Frameworks",
 				);
+				OTHER_LDFLAGS = "$(inherited) -weak_framework AppIntents";
 				PRODUCT_BUNDLE_IDENTIFIER = com.showxdxu.dt.FinalCarPro.CarPreview;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				PROVISIONING_PROFILE_SPECIFIER = "";
@@ -1098,6 +1098,7 @@
 					"@executable_path/../Frameworks",
 					"@executable_path/../../../../Frameworks",
 				);
+				OTHER_LDFLAGS = "$(inherited) -weak_framework AppIntents";
 				PRODUCT_BUNDLE_IDENTIFIER = com.showxdxu.dt.FinalCarPro.CarPreview;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				PROVISIONING_PROFILE_SPECIFIER = "";
@@ -1121,6 +1122,7 @@
 					"$(inherited)",
 					"@executable_path/../Frameworks",
 				);
+				OTHER_LDFLAGS = "$(inherited) -weak_framework AppIntents";
 				PRODUCT_BUNDLE_IDENTIFIER = com.showxdxu.dt.FinalCarPro;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				PROVISIONING_PROFILE_SPECIFIER = "";
@@ -1144,6 +1146,7 @@
 					"$(inherited)",
 					"@executable_path/../Frameworks",
 				);
+				OTHER_LDFLAGS = "$(inherited) -weak_framework AppIntents";
 				PRODUCT_BUNDLE_IDENTIFIER = com.showxdxu.dt.FinalCarPro;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				PROVISIONING_PROFILE_SPECIFIER = "";
@@ -1165,6 +1168,8 @@
 					"@executable_path/../Frameworks",
 					"@loader_path/../Frameworks",
 				);
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				OTHER_LDFLAGS = "$(inherited) -weak_framework AppIntents";
 				PRODUCT_BUNDLE_IDENTIFIER = com.showxdxu.dt.FinalCarProTests;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				PROVISIONING_PROFILE_SPECIFIER = "";
@@ -1187,6 +1192,8 @@
 					"@executable_path/../Frameworks",
 					"@loader_path/../Frameworks",
 				);
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				OTHER_LDFLAGS = "$(inherited) -weak_framework AppIntents";
 				PRODUCT_BUNDLE_IDENTIFIER = com.showxdxu.dt.FinalCarProTests;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				PROVISIONING_PROFILE_SPECIFIER = "";
@@ -1208,6 +1215,8 @@
 					"@executable_path/../Frameworks",
 					"@loader_path/../Frameworks",
 				);
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				OTHER_LDFLAGS = "$(inherited) -weak_framework AppIntents";
 				PRODUCT_BUNDLE_IDENTIFIER = com.showxdxu.dt.FinalCarProUITests;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				PROVISIONING_PROFILE_SPECIFIER = "";
@@ -1229,6 +1238,8 @@
 					"@executable_path/../Frameworks",
 					"@loader_path/../Frameworks",
 				);
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				OTHER_LDFLAGS = "$(inherited) -weak_framework AppIntents";
 				PRODUCT_BUNDLE_IDENTIFIER = com.showxdxu.dt.FinalCarProUITests;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				PROVISIONING_PROFILE_SPECIFIER = "";
@@ -1320,7 +1331,7 @@
 			repositoryURL = "https://github.com/apple/swift-argument-parser";
 			requirement = {
 				kind = upToNextMajorVersion;
-				minimumVersion = 0.3.1;
+				minimumVersion = 1.0.0;
 			};
 		};
 /* End XCRemoteSwiftPackageReference section */

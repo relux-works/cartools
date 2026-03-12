@@ -5,9 +5,7 @@
 //  Created by Xudong Xu on 12/11/19.
 //
 
-import Cocoa
-import CoreUI
-import CoreThemeDefinition
+import Foundation
 import ArgumentParser
 import Cartooldt
 
