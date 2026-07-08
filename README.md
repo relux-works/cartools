@@ -5,14 +5,12 @@
 <a href="https://github.com/0xxd0/cartools/actions?query=workflow%3Abuild"><img src="https://github.com/0xxd0/cartools/workflows/build/badge.svg?branch=master"></a>
 </p>
 
-
 ## Products Contains
 
 - **macOS Application**. Written in pure Swift, let you browse renditions and export resources in Asset.car file.
 - **Command Line Tools**. Extracting Asset.car file in terminal.
 - **QuickLook Preview Extension**. Inspector for Asset.car file without open it.
 - **Framework**. The underlying infrastructure called CartoolKit. which is based on PrivateFramework CoreUI, CoreThemeDefinition.
-
 
 ## macOS App Previews and Screenshots
 
@@ -56,7 +54,6 @@ brew cask install Final\ Car\ Pro
 ```
 -->
 
-
 ## Command Line Tools
 
 **cartool** is a swift Command Line Tools which allow you extract the resource of car file in terminal. 
@@ -92,7 +89,6 @@ OPTIONS:
   -h, --help              Show help information.
 ```
 
-
 ## Framework
 
 **CartoolKit** is the underlying framework which empowered macOS Application and Command Line Tool. 
@@ -121,12 +117,12 @@ let renditions = try reader.read()
 This project is part of the open-source ecosystem of
 [Relux Works](https://relux.works), an AI-native software development studio.
 We build fixed-price MVPs, rescue vibe-coded apps, run local AI inference, and
-train teams to work with coding agents — and we open-source much of the
-infrastructure behind it.
+train teams to work with coding agents. Much of the infrastructure behind that
+work is open source.
 
 - Full catalog: [relux.works/en/open-source](https://relux.works/en/open-source/)
 - Agentic enablement: [agent harnesses & team training](https://relux.works/en/agentic-enablement/)
-- Hire us the agent-native way — point your assistant at `https://api.relux.works/mcp`
+- Hire us the agent-native way: point your assistant at `https://api.relux.works/mcp`
 - Contact: ivan@relux.works
 
 <!-- relux-ecosystem:end -->
